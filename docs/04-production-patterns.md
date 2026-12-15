@@ -253,7 +253,7 @@ Every piece of content that mentions a tool should include the relevant affiliat
 | Platform | Link | Context |
 |----------|------|---------|
 | Hostinger | `https://hostinger.com?REFERRALCODE=1CRISTIAN62` | Hosting, VPS mentions |
-| n8n | `https://n8n.partnerlinks.io/wpqwwllhiznx` | Automation workflow mentions |
+| n8n | `https://n8n.partnerlinks.io/a5noxz62h0vk` | Automation workflow mentions |
 | Amazon | Tag: `cristiantal04-20` → `amazon.com/dp/ASIN?tag=cristiantal04-20` | Book or tool recommendations |
 | Skool | `https://www.skool.com/cagala-aprende-repite/about` | Community mentions (use `/about` for tracking) |
 
